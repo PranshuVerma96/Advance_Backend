@@ -1,0 +1,25 @@
+import express, { Router } from "express";
+import { home } from "../controllers/user.controllers.js";
+import { readController } from "../controllers/read.controllers.js";
+import { readWithID } from "../controllers/readWithId.controllers.js";
+import { createUser } from "../controllers/createUser.conrollers.js";
+import { updateUserWithID } from "../controllers/updateUserWithID.js";
+import { updateUser } from "../controllers/updateUser.controllers.js";
+import { deleteUser } from "../controllers/deleteUser.controllers.js";
+
+const userRounter = Router();
+
+userRounter.get("/", home);
+
+userRounter.get("/read/:username", readController);
+
+userRounter.get("/read", readWithID);
+userRounter.post("/create", createUser);
+
+userRounter.put("/update/:id", updateUserWithID);
+
+userRounter.put("/update", updateUser);
+
+userRounter.delete("/delete/", deleteUser);
+
+export default userRounter;
