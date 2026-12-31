@@ -5,5 +5,5 @@ export const updateUser = async (req, res) => {
     res.status(200).json({ message: "every thing is fine " });
   } catch (error) {
     res.status(400).json({ message: error.message });
-  }
+  };
 };
