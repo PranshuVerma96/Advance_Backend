@@ -10,6 +10,7 @@ import { deleteUser } from "../controllers/deleteUser.controllers.js";
 const userRounter = Router();
 
 userRounter.get("/", home);
+// read ke liye route he 
 userRounter.get("/read/:username", readController);
 userRounter.get("/read", readWithID);
 userRounter.post("/create", createUser);
