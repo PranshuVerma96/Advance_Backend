@@ -19,7 +19,6 @@ userRounter.post("/create", createUser);
 userRounter.put("/update/:id", updateUserWithID);
 
 userRounter.put("/update", updateUser);
-
 userRounter.delete("/delete/", deleteUser);
 
 export default userRounter;
