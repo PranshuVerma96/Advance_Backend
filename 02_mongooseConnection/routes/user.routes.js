@@ -12,7 +12,9 @@ const userRounter = Router();
 userRounter.get("/", home);
 // read ke liye route he 
 userRounter.get("/read/:username", readController);
+
 userRounter.get("/read", readWithID);
+// user create he route he 
 userRounter.post("/create", createUser);
 
 userRounter.put("/update/:id", updateUserWithID);
