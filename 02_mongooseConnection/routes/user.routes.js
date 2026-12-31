@@ -11,7 +11,6 @@ const userRounter = Router();
 
 userRounter.get("/", home);
 userRounter.get("/read/:username", readController);
-
 userRounter.get("/read", readWithID);
 userRounter.post("/create", createUser);
 
