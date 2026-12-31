@@ -8,4 +8,4 @@ export  const readWithID = async (req, res) => {
   } catch (error) {
     return res.status(400).json(error.message, "User not found");
   };
-}
+};
