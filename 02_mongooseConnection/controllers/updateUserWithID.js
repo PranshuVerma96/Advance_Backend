@@ -7,5 +7,5 @@ export const updateUserWithID = async (req, res) => {
     res.status(200).json(user);
   } catch (error) {
     return res.status(400).json(error.message);
-  }
+  };
 };
