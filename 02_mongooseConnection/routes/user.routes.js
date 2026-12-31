@@ -17,6 +17,7 @@ userRounter.get("/read", readWithID);
 // user create he route he 
 userRounter.post("/create", createUser);
 
+// user update ke liye he route he 
 userRounter.put("/update/:id", updateUserWithID);
 
 userRounter.put("/update", updateUser);
