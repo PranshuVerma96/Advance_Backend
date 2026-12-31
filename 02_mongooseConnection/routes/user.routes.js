@@ -10,7 +10,6 @@ import { deleteUser } from "../controllers/deleteUser.controllers.js";
 const userRounter = Router();
 
 userRounter.get("/", home);
-
 userRounter.get("/read/:username", readController);
 
 userRounter.get("/read", readWithID);
