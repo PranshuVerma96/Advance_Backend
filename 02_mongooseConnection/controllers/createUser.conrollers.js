@@ -14,4 +14,4 @@ export const createUser = async (req, res) => {
       message: error.message,
     });
   }
-}
+};

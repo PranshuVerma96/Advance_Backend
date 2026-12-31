@@ -6,4 +6,4 @@ export const deleteUser = async (req, res) => {
   } catch (error) {
     res.send({ message: "User not found" });
   }
-}
+};
