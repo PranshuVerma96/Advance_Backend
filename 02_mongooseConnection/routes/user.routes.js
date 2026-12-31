@@ -21,6 +21,8 @@ userRounter.post("/create", createUser);
 userRounter.put("/update/:id", updateUserWithID);
 
 userRounter.put("/update", updateUser);
+
+// ye user delete ke liye route he 
 userRounter.delete("/delete/", deleteUser);
 
 export default userRounter;
