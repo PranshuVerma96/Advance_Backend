@@ -23,13 +23,16 @@ const SignUp = () => {
       },{
         withCredentials:true
       }) 
-      console.log(data.respose?.data);
+      console.log(data);
+      
       
       
     } catch (error) {
       console.log(error.data);
       
-      
+       console.log("Message:", error.message);
+  console.log("Status:", error.response?.status);
+  console.log("Backend:", error.response?.data);
     }
 
 
